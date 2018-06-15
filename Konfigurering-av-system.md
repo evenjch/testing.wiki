@@ -1,0 +1,1 @@
+Her står info om konfigurering
